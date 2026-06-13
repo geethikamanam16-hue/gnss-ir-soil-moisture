@@ -1,0 +1,11 @@
+# GNSS-IR Soil Moisture Pipeline — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+gnssrefl
+georinex
+xarray
+pandas
+numpy
+scipy
+matplotlib
+netCDF4

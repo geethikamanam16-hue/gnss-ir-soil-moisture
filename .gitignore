@@ -1,0 +1,83 @@
+# =============================================================================
+# GNSS-IR Soil Moisture Pipeline — .gitignore
+# =============================================================================
+
+# --- Large data directories (DO NOT commit) ----------------------------------
+dataset/
+refl_code/
+output/
+
+# --- Python cache and build artefacts ----------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+wheels/
+
+# --- Virtual environments ----------------------------------------------------
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# --- Environment / secrets ---------------------------------------------------
+*.env
+.env.*
+secrets.yml
+secrets.yaml
+credentials.json
+
+# --- Jupyter Notebooks -------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# --- IDE and editor files ----------------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# --- OS-generated files ------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs and temporary files ------------------------------------------------
+*.log
+*.tmp
+*.bak
+*.orig
+
+# --- NetCDF / HDF5 / binary data files (large) -------------------------------
+*.nc
+*.nc4
+*.h5
+*.hdf5
+*.grb
+*.grib
+
+# --- Compressed archives -----------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
